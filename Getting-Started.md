@@ -1,0 +1,2 @@
+# Local Environment Setup
+In a terminal, run the following command from the root of the repository: `./automation/setup-environment.ps1` -- You may need to run the following command if you receive a Script Execution Policy error: `Set-ExecutionPolicy Bypass -Scope Process` -- Run the setup script again afterwards.
